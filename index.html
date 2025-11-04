@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Aquino's Portfolio</title>
+
+        <!-- Links -->
+        <link href="https://fonts.googleapis.com/css2?family=Paytone+One&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+
+        
+        <link rel="icon" href="img/favicon.ico" type="image/x-icon">
+        
+        <link rel="stylesheet" href="style.css">
+        <script src="navfix.js"></script>
+        <script src="hoverimg.js"></script>
+        <script src="footer.js"></script>
+        <script src="titles.js"></script>
+        <script src="aboutanimation.js"></script>
+
+
+    </head>
+    <body>
+        <!-- Navigation Header -->
+         <header>
+            <div class="logo-container">
+                <img src="img/logo.png" alt="Logo" class="logo" />
+            </div>
+            <button class="nav-toggle" id="navToggle"></button>
+            <nav class="nav-right">
+                <a href="#Home">Home</a>
+                <a href="#about">About</a>
+                <a href="#work">Work</a>
+                <a href="#contact">Contact</a>
+                <a href="img/CV-AQUINO.pdf" class="btn" download>Download CV</a>
+            </nav>
+        </header>
+
+        <!-- Hero Section -->
+        <section id="Home"class="hero">
+            <div class="hero-text">
+                <p class="hero-overlap">Hi, my name is</p>
+                    <div class="name-wrapper">
+                        <h1 class="paytone-heading primary">JESSE</h1>
+                        <h3 class="paytone-heading secondary">Amber P. Aquino</h3>
+                    </div>
+
+                <p class="role-intro">I am <span id="changing-title">Front-end Developer</span></p>
+
+                <p class="hero-overlap">An open-minded learner who embraces challenges and keeps growing, even in difficult times.</p>
+                <div class="hero-info">
+                <div class="info-item">
+                    <span class="proicons--location"></span>
+                    <span class="info-text"><strong>Sariaya, Quezon Province</strong></span>
+                </div>
+                <div class="info-item">
+                    <span class="line-md--compass-loop"></span>
+                    <span class="info-text"><strong>2nd Year IT Student</strong></span>
+                </div>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <img src="img/me.png" alt="Jesse" class="hero-image" />
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about-section">
+            <div class="about-container">
+                <h2>About Me</h2>
+                <div class="divider"></div>
+
+                <div class="about-card">
+                    <img src="img/am1.jpg" 
+                        data-hover-images="img/am2.jpg,img/am3.jpg"
+                        alt="Experience 1"
+                        class="hover-slideshow">
+                        <p> I'm<strong> Jesse Amber P. Aquino,</strong> a 2nd-year college student who is eager to 
+                            learn and always open-minded. I’m dedicated, adaptable, and willing to work extra hours 
+                            when needed to get the job done. I enjoy taking on new challenges and continuously 
+                            improving myself to grow both personally and professionally.<br><br>
+                            <span class="hover-note">Hover over the image!</span></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills-section">
+        <h2>Skills</h2>
+        <div class="divider"></div>
+        <p>The skills and technologies I’m really good at:</p>
+
+        <div class="skills-marquee">
+            <div class="skills-track">
+        
+            <!-- Adaptable -->
+            <div class="skill-item"><img src="img/adaptive.jpg" alt="Adaptable"><p>Adaptable</p><span class="skill-desc">Adaptable mindset and continuous learning</span></div>
+            <!-- Curious-->
+            <div class="skill-item"><img src="img/curious.jpg" alt="Curious"><p>Curious</p><span class="skill-desc">Intellectual curiosity and growth</span></div>
+            <!-- Flexible -->
+            <div class="skill-item"><img src="img/flexible.jpg" alt="Flexible"><p>Flexible</p><span class="skill-desc">Flexibility and responsiveness to change</span></div>
+            <!-- Innovative -->
+            <div class="skill-item"><img src="img/innovative.jpg" alt="Innovative"><p>Innovative</p><span class="skill-desc">Innovative thinking and execution</span></div>
+            <!-- Analytical -->
+            <div class="skill-item"><img src="img/analytical.jpg" alt="analytical"><p>Analytical</p><span class="skill-desc">Analytical mindset and decision-making</span></div>
+            <!-- Motivated -->
+            <div class="skill-item"><img src="img/motivation.jpg" alt="Motivated"><p>Motivated</p><span class="skill-desc">Motivated and results-driven mindset</span></div>
+            <!-- Eager -->
+            <div class="skill-item"><img src="img/Eager.jpg" alt="eager"><p>Eager</p><span class="skill-desc">Eagerness and enthusiasm for improvement</span></div>
+            <!-- Agile -->
+            <div class="skill-item"><img src="img/agile.jpg" alt="agile"><p>Agile</p><span class="skill-desc">Agility and adaptability in work processes</span></div>
+            <!-- VS Code -->
+            <div class="skill-item"><img src="img/visual studio.jpg" alt="VS Code"><p>VS Code</p><span class="skill-desc">Code editor with extensions</span></div>
+            <!-- HTML -->
+            <div class="skill-item"><img src="img/html.jpg" alt="HTML"><p>HTML</p><span class="skill-desc">Structure for web pages</span></div>
+            <!-- CSS -->
+            <div class="skill-item"><img src="img/css.jpg" alt="CSS"><p>CSS</p><span class="skill-desc">Style and layout web</span></div>
+            <!-- JavaScript -->
+            <div class="skill-item"><img src="img/js.jpg" alt="JavaScript"><p>JavaScript</p><span class="skill-desc">Interactive website scripting</span></div>
+            <!-- Discord -->
+            <div class="skill-item"><img src="img/dc.jpg" alt="Discord"><p>Discord</p><span class="skill-desc">Collaboration and project communication</span></div>
+            <!-- Photoshop -->
+            <div class="skill-item"><img src="img/ps.jpg" alt="Photoshop"><p>Photoshop</p><span class="skill-desc">Visual design and content development</span></div>
+            <!-- GitHub -->
+            <div class="skill-item"><img src="img/github.png" alt="GitHub"><p>GitHub</p><span class="skill-desc">Code hosting and collaboration</span></div>
+            <!-- Canva -->
+            <div class="skill-item"><img src="img/canva.jpg" alt="Canva"><p>Canva</p><span class="skill-desc">Easy graphic design tool</span></div>
+
+            <!-- Repeat skills for infinite scroll -->
+            <div class="skill-item"><img src="img/adaptive.jpg" alt="Adaptable"><p>Adaptable</p><span class="skill-desc">Adaptable mindset and continuous learning</span></div>
+            <div class="skill-item"><img src="img/curious.jpg" alt="Curious"><p>Curious</p><span class="skill-desc">Intellectual curiosity and growth</span></div>
+            <div class="skill-item"><img src="img/flexible.jpg" alt="flexible"><p>Flexible</p><span class="skill-desc">Flexibility and responsiveness to change</span></div>
+            <div class="skill-item"><img src="img/innovative.jpg" alt="innovative"><p>Innovative</p><span class="skill-desc">Innovative thinking and execution</span></div>
+            <div class="skill-item"><img src="img/analytical.jpg" alt="Analytical"><p>Analytical</p><span class="skill-desc">Analytical mindset and decision-making</span></div>
+            <div class="skill-item"><img src="img/motivation.jpg" alt="Motivated"><p>Motivated</p><span class="skill-desc">Motivated and results-driven mindset</span></div>
+            <div class="skill-item"><img src="img/Eager.jpg" alt="eager"><p>Eager</p><span class="skill-desc">Eagerness and enthusiasm for improvement</span></div>
+            <div class="skill-item"><img src="img/agile.jpg" alt="Agile"><p>Agile</p><span class="skill-desc">Agility and adaptability in work processes</span></div>
+            <div class="skill-item"><img src="img/visual studio.jpg" alt="VS Code"><p>VS Code</p><span class="skill-desc">Code editor with extensions</span></div>
+            <div class="skill-item"><img src="img/html.jpg" alt="HTML"><p>HTML</p><span class="skill-desc">Structure for web pages</span></div>
+            <div class="skill-item"><img src="img/css.jpg" alt="CSS"><p>CSS</p><span class="skill-desc">Style and layout web</span></div>
+            <div class="skill-item"><img src="img/js.jpg" alt="JavaScript"><p>JavaScript</p><span class="skill-desc">Interactive website scripting</span></div>
+            <div class="skill-item"><img src="img/dc.jpg" alt="Discord"><p>Discord</p><span class="skill-desc">Collaboration and project communication</span></div>
+            <div class="skill-item"><img src="img/ps.jpg" alt="Photoshop"><p>Photoshop</p><span class="skill-desc">Visual design and content development</span></div>
+            <div class="skill-item"><img src="img/github.png" alt="GitHub"><p>GitHub</p><span class="skill-desc">Code hosting and collaboration</span></div>
+            <div class="skill-item"><img src="img/canva.jpg" alt="canva"><p>Canva</p><span class="skill-desc">Easy graphic design tool</span></div>
+            </div>
+        </div>
+        </section>
+
+
+        <!-- Education Section -->
+        <section id="experience" class="about-section">
+            <div class="about-container">
+                <h2>Education</h2>
+                <div class="divider"></div>
+                <p class="experience-subtitle">Here is a quick summary of my educational background:</p>
+                
+                 <!-- Education Card 5 -->
+                <div class="experience-card">
+                    <img src="img/e4.jpg" 
+                    alt="CSTC" 
+                    class="experience-logo">
+                    <div class="experience-main">
+                        <div class="experience-header">
+                            <h4>College of Sciences, Technology and Communication Inc. (Sariaya, Quezon Province) </h4>
+                            <span class="experience-date">2023-Present</span>
+                        </div>
+                        <p class="experience-subtext"><i>College</i></p>
+                    </div>
+                </div>
+
+                 <!-- Education Card 4 -->
+                <div class="experience-card">
+                    <img src="img/e4.jpg" 
+                    alt="cstc" 
+                    class="experience-logo">
+                    <div class="experience-main">
+                        <div class="experience-header">
+                            <h4>College of Sciences, Technology and Communication Inc. (Sariaya, Quezon Province) </h4>
+                            <span class="experience-date">2021-2023</span>
+                        </div>
+                        <p class="experience-subtext"><i>Senior High School</i></p>
+                    </div>
+                </div>
+
+                 <!-- Education Card 3 -->
+                <div class="experience-card">
+                    <img src="img/e3.jpg" 
+                    alt="St. Francis" 
+                    class="experience-logo">
+                    <div class="experience-main">
+                        <div class="experience-header">
+                            <h4>St. Francis High School (Sariaya, Quezon Province) </h4>
+                            <span class="experience-date">2017-2021</span>
+                        </div>
+                        <p class="experience-subtext"><i>High School</i></p>
+                    </div>
+                </div>
+
+                <!-- Education Card 2 -->
+                <div class="experience-card">
+                    <img src="img/e2.jpg" 
+                    alt="Sariaya East Elem School" 
+                    class="experience-logo">
+                    <div class="experience-main">
+                        <div class="experience-header">
+                            <h4>Sariaya East Elementary School (Sariaya, Quezon Province) </h4>
+                            <span class="experience-date">2016-2017</span>
+                        </div>
+                        <p class="experience-subtext"><i>Elementary</i></p>
+                    </div>
+                </div>
+
+                                <!-- Education Card 1 -->
+                <div class="experience-card">
+                    <img src="img/e1.jpg" 
+                    alt="Labas Elementary School" 
+                    class="experience-logo">
+                    <div class="experience-main">
+                        <div class="experience-header">
+                            <h4>Labas Elementary School (Sta Rosa, Laguna) </h4>
+                            <span class="experience-date">2011-2016</span>
+                        </div>
+                        <p class="experience-subtext"><i>Elementary</i></p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Hobbies Section -->
+        <section class="hobbies-section-new">
+        <h2>Hobbies</h2>
+        <div class="divider"></div>
+        <p>The activities I enjoy and am passionate about:</p>
+
+        <div class="hobbies-marquee-new">
+            <div class="hobbies-track-new">
+
+            <!-- Basketball -->
+            <div class="hobby-item-new"><img src="img/basketball.jpg" alt="Basketball"><p>Basketball</p><span class="hobby-desc-new">Staying active through teamwork and energy</span></div>
+
+            <!-- Weight Training -->
+            <div class="hobby-item-new"><img src="img/weight.jpg" alt="Weight Training"><p>Weight Training</p><span class="hobby-desc-new">Building strength and discipline</span></div>
+
+            <!-- Running -->
+            <div class="hobby-item-new"><img src="img/running.jpg" alt="Running"><p>Running</p><span class="hobby-desc-new">Endurance and mental clarity</span></div>
+
+            <!-- Traditional Drawing & Painting -->
+            <div class="hobby-item-new"><img src="img/drawing.jpg" alt="Drawing and Painting"><p>Drawing & Painting</p><span class="hobby-desc-new">Creative expression through art</span></div>
+
+            <!-- Photography -->
+            <div class="hobby-item-new"><img src="img/photography.jpg" alt="Photography"><p>Photography</p><span class="hobby-desc-new">Capturing meaningful moments</span></div>
+
+            <!-- Crafting -->
+            <div class="hobby-item-new"><img src="img/crafting.jpg" alt="Crafting"><p>Crafting</p><span class="hobby-desc-new">Designing handmade and DIY creations</span></div>
+
+            <!-- Coding / Front-end Development -->
+            <div class="hobby-item-new"><img src="img/coding.jpg" alt="Coding"><p>Coding / Front-end Dev</p><span class="hobby-desc-new">Bringing ideas to life on the web</span></div>
+
+            <!-- Gaming -->
+            <div class="hobby-item-new"><img src="img/gaming.jpg" alt="Gaming"><p>Gaming</p><span class="hobby-desc-new">Immersive gameplay and strategy</span></div>
+
+            <!-- Reading -->
+            <div class="hobby-item-new"><img src="img/reading.jpg" alt="Reading"><p>Reading</p><span class="hobby-desc-new">Exploring stories and ideas</span></div>
+
+            <!-- Writing / Journaling -->
+            <div class="hobby-item-new"><img src="img/writing.jpg" alt="Writing"><p>Writing / Journaling</p><span class="hobby-desc-new">Reflecting and expressing through words</span></div>
+
+            <!-- Music -->
+            <div class="hobby-item-new"><img src="img/music.jpg" alt="Music"><p>Music</p><span class="hobby-desc-new">Listening, rhythm, and creativity</span></div>
+
+            <!-- Board Games -->
+            <div class="hobby-item-new"><img src="img/boardgames.jpg" alt="Board Games"><p>Board Games</p><span class="hobby-desc-new">Fun challenges with friends</span></div>
+
+            <!-- Repeat for infinite scroll -->
+            <div class="hobby-item-new"><img src="img/basketball.jpg" alt="Basketball"><p>Basketball</p><span class="hobby-desc-new">Staying active through teamwork and energy</span></div>
+            <div class="hobby-item-new"><img src="img/weight.jpg" alt="Weight Training"><p>Weight Training</p><span class="hobby-desc-new">Building strength and discipline</span></div>
+            <div class="hobby-item-new"><img src="img/running.jpg" alt="Running"><p>Running</p><span class="hobby-desc-new">Endurance and mental clarity</span></div>
+            <div class="hobby-item-new"><img src="img/drawing.jpg" alt="Drawing and Painting"><p>Drawing & Painting</p><span class="hobby-desc-new">Creative expression through art</span></div>
+            <div class="hobby-item-new"><img src="img/photography.jpg" alt="Photography"><p>Photography</p><span class="hobby-desc-new">Capturing meaningful moments</span></div>
+            <div class="hobby-item-new"><img src="img/crafting.jpg" alt="Crafting"><p>Crafting</p><span class="hobby-desc-new">Designing handmade and DIY creations</span></div>
+            <div class="hobby-item-new"><img src="img/coding.jpg" alt="Coding"><p>Coding / Front-end Dev</p><span class="hobby-desc-new">Bringing ideas to life on the web</span></div>
+            <div class="hobby-item-new"><img src="img/gaming.jpg" alt="Gaming"><p>Gaming</p><span class="hobby-desc-new">Immersive gameplay and strategy</span></div>
+            <div class="hobby-item-new"><img src="img/reading.jpg" alt="Reading"><p>Reading</p><span class="hobby-desc-new">Exploring stories and ideas</span></div>
+            <div class="hobby-item-new"><img src="img/writing.jpg" alt="Writing"><p>Writing / Journaling</p><span class="hobby-desc-new">Reflecting and expressing through words</span></div>
+            <div class="hobby-item-new"><img src="img/music.jpg" alt="Music"><p>Music</p><span class="hobby-desc-new">Listening, rhythm, and creativity</span></div>
+            <div class="hobby-item-new"><img src="img/boardgames.jpg" alt="Board Games"><p>Board Games</p><span class="hobby-desc-new">Fun challenges with friends</span></div>
+
+            </div>
+        </div>
+        </section>
+        
+        <!-- Works Section -->
+        <section id="work" class="about-section">
+            <div class="about-container">
+                <h2>Works</h2>
+                <div class="divider"></div>
+                <p class="experience-subtitle">Some of the noteworthy projects I have built:</p>
+
+                <!-- Card 1 -->
+                <div class="work-card">
+                    <img src="img/art1.jpg" 
+                        data-hover-images="img/art2.jpg,img/art3.jpg"
+                        class="hover-slideshow"
+                        alt="Artworks">
+                    <div class="work-content">
+                        <h4>Artworks</h4>
+                        <p>Creates expressive hand-drawn and painted artworks, combining traditional techniques
+                             with a passion for detailed illustrations, creative storytelling, and visually engaging designs.
+                        </p>
+                        <div class="tags">
+                            <span class="tag">Traditional</span>
+                        </div>
+
+                        <button class="view-images-btn">View Images</button>
+                    </div>
+
+                </div>
+
+        </section>
+
+        <!-- Modal for viewing images -->
+        <div id="imageModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <img id="modalMainImage" src="" alt="Full Image">
+                <div id="modalThumbnails" class="thumbnail-container"></div>
+            </div>
+        </div>
+
+
+
+
+        
+        <!-- Contact Me Section -->
+        <footer id="contact">
+            <h3>Get in touch</h3>
+                        <div class="divider"></div>
+            <p>
+                Feel free to reach out to me via email for collaborations, inquiries, or project opportunities.
+            </p>
+            <div class="contact">
+                <div class="contact-item">
+                    <span class="material-symbols--mail-outline-rounded"></span>
+                    <span data-copy="aineredota16@gmail.com">Jesseambera@gmail.com</span>
+                    <span class="solar--copy-linear" title="Copy" onclick="copyToClipboard('Jesseambera@gmail.com')"></span>
+                </div>
+
+                <div class="contact-item">
+                    <span class="material-symbols--call"></span>
+                    <span data-copy="0928-385-5593">0993-143-3967</span>
+                    <span class="solar--copy-linear" title="Copy" onclick="copyToClipboard('09931433967')"></span>
+                </div>
+
+                <!-- Grouping the LinkedIn section -->
+                <div class="contact-social">
+                    <p>You may also find me on this platforms!</p>
+                    <a href="https://www.facebook.com/jesseamber.aquino/" target="_blank">
+                        <span class="line-md--facebook"></span>
+                    </a>
+                </div>
+        </footer>
+
